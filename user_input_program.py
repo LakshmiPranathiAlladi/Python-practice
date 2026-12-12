@@ -1,0 +1,13 @@
+# Program: User Input Program
+
+num1=int(input("Enter first number:"))
+num2=int(input("Enter second number:"))
+sum=num1+num2
+print("Sum is:", sum)
+
+# Sample input:
+#10
+#20
+#
+# Output: 
+# Sum is:30
